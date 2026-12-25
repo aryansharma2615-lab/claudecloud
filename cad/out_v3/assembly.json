@@ -1,0 +1,430 @@
+{
+ "parts": [
+  {
+   "id": "upper_arm_root",
+   "label": "Upper arm, shoulder half",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "J1 hub + hollow cable path; spigot carries the arm moment, print upright",
+   "size": [
+    195.0,
+    70.0,
+    155.0
+   ],
+   "valid": true,
+   "grams": 126,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "upper_arm_link",
+   "label": "Upper arm, elbow half",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "beam + elbow boss + J2 motor seat; flange bolts with 4\u00d7 M4, alu tubes run through both halves",
+   "size": [
+    231.0,
+    66.0,
+    68.0
+   ],
+   "valid": true,
+   "grams": 146,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "forearm",
+   "label": "Forearm",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "fits the H2S bed diagonally; motor behind the elbow balances it",
+   "size": [
+    372.0,
+    44.0,
+    112.0
+   ],
+   "valid": true,
+   "grams": 178,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "no",
+    "Bambu H2S": "diagonal 32"
+   }
+  },
+  {
+   "id": "forearm_cover",
+   "label": "Forearm cover",
+   "kind": "printed",
+   "material": "PETG",
+   "printer": "Ender 3 S1 Pro",
+   "note": "closes the forearm box; belt access",
+   "size": [
+    272.8,
+    37.2,
+    3.2
+   ],
+   "valid": true,
+   "grams": 23,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "diagonal 38",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "upper_arm_cover_root",
+   "label": "Upper-arm cover 1",
+   "kind": "printed",
+   "material": "PETG",
+   "printer": "Ender 3 S1 Pro",
+   "note": "screwed + glued: closes the box section (stiffness \u00d71.7)",
+   "size": [
+    71.8,
+    43.2,
+    3.2
+   ],
+   "valid": true,
+   "grams": 7,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "upper_arm_cover_link",
+   "label": "Upper-arm cover 2",
+   "kind": "printed",
+   "material": "PETG",
+   "printer": "Ender 3 S1 Pro",
+   "note": "screwed + glued: closes the box section",
+   "size": [
+    168.8,
+    43.2,
+    3.2
+   ],
+   "valid": true,
+   "grams": 16,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "wrist_flange",
+   "label": "Wrist flange",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "V-seats need stiffness; balls are hardened steel, magnets only preload",
+   "size": [
+    70.0,
+    70.0,
+    59.0
+   ],
+   "valid": true,
+   "grams": 34,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "shoulder_housing",
+   "label": "Shoulder housing",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Holds the big bearing pair. The arm's weight goes into these bearings, not into a motor.",
+   "size": [
+    120.0,
+    118.0,
+    120.0
+   ],
+   "valid": true,
+   "grams": 236,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "j1_motor_bracket",
+   "label": "Shoulder motor bracket",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Hangs the geared shoulder motor under the deck.",
+   "size": [
+    70.0,
+    64.0,
+    34.0
+   ],
+   "valid": true,
+   "grams": 33,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "rake_mount",
+   "label": "Breakaway rake mount",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Three steel balls and magnets. A hard bump makes the rake let go instead of pushing on.",
+   "size": [
+    105.0,
+    70.0,
+    36.2
+   ],
+   "valid": true,
+   "grams": 63,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "rake_blade",
+   "label": "Rake blade",
+   "kind": "printed",
+   "material": "PETG",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Two ribs keep it stiff. Its corners also push and hook the door.",
+   "size": [
+    48.0,
+    120.0,
+    144.0
+   ],
+   "valid": true,
+   "grams": 84,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "rake_edge",
+   "label": "Soft rubber edge",
+   "kind": "printed",
+   "material": "TPU 95A",
+   "printer": "Ender 3 S1 Pro",
+   "note": "The only thing that can ever touch a build plate.",
+   "size": [
+    6.0,
+    120.0,
+    10.0
+   ],
+   "valid": true,
+   "grams": 5,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "rake_nose",
+   "label": "Soft nose",
+   "kind": "printed",
+   "material": "TPU 95A",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Pushes the door glass.",
+   "size": [
+    60.0,
+    16.6,
+    16.6
+   ],
+   "valid": true,
+   "grams": 11,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "camera_box",
+   "label": "Camera box",
+   "kind": "printed",
+   "material": "PETG",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Looks along the rake, so you see what it sees.",
+   "size": [
+    26.0,
+    44.0,
+    25.8
+   ],
+   "valid": true,
+   "grams": 13,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "chute_h2s",
+   "label": "Drop chute",
+   "kind": "printed",
+   "material": "ASA",
+   "printer": "Bambu H2S",
+   "note": "Fills the gap between the plate and the door, so small prints can't fall inside the printer.",
+   "size": [
+    55.0,
+    102.0,
+    300.0
+   ],
+   "valid": true,
+   "grams": 214,
+   "solids": 1,
+   "fits": {
+    "Ender 3 S1 Pro": "no",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "post",
+   "label": "4080 V-slot aluminium post, 700 mm",
+   "kind": "bought"
+  },
+  {
+   "id": "post_foot",
+   "label": "Steel foot plate, bolted through the table",
+   "kind": "bought"
+  },
+  {
+   "id": "z_plate",
+   "label": "Lift carriage plate + wheels",
+   "kind": "bought"
+  },
+  {
+   "id": "z_screw",
+   "label": "Lift screw (holds its height with the power off)",
+   "kind": "bought"
+  },
+  {
+   "id": "z_motor",
+   "label": "NEMA 17 lift motor",
+   "kind": "bought"
+  },
+  {
+   "id": "z_motor_mount",
+   "label": "Lift motor plate",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_gearmotor",
+   "label": "NEMA 17 with 27:1 gearbox: shoulder",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_pulley_small",
+   "label": "16-tooth pulley",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_brg_bottom",
+   "label": "6806 bearing (30\u00d742\u00d77) \u2014 J1 lower",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_brg_top",
+   "label": "6806 bearing \u2014 J1 upper; the pair takes the 14.4 N\u00b7m arm moment",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_pulley_out",
+   "label": "GT2 64T \u2014 J1 output pulley clamped on the spigot",
+   "kind": "bought"
+  },
+  {
+   "id": "ua_tube_top",
+   "label": "Alu tube 25\u00d725\u00d72 \u2014 upper-arm spine (with its twin: sag 14 mm \u2192 0.2 mm)",
+   "kind": "bought"
+  },
+  {
+   "id": "ua_tube_bot",
+   "label": "Alu tube 25\u00d725\u00d72 \u2014 stacked under the first; spacing them is what makes the beam stiff",
+   "kind": "bought"
+  },
+  {
+   "id": "fa_tube",
+   "label": "Alu tube 20\u00d720\u00d71.5 \u2014 forearm spine",
+   "kind": "bought"
+  },
+  {
+   "id": "j2_brg_bottom",
+   "label": "6805 bearing (25\u00d737\u00d77) \u2014 elbow lower",
+   "kind": "bought"
+  },
+  {
+   "id": "j2_brg_top",
+   "label": "6805 bearing \u2014 elbow upper",
+   "kind": "bought"
+  },
+  {
+   "id": "w_brg_bottom",
+   "label": "6704 bearing (20\u00d727\u00d74) \u2014 wrist lower",
+   "kind": "bought"
+  },
+  {
+   "id": "w_brg_top",
+   "label": "6704 bearing \u2014 wrist upper",
+   "kind": "bought"
+  },
+  {
+   "id": "j2_gearmotor",
+   "label": "NEMA 17 with 27:1 gearbox: elbow",
+   "kind": "bought"
+  },
+  {
+   "id": "w_gearmotor",
+   "label": "NEMA 17 with 5:1 gearbox: wrist",
+   "kind": "bought"
+  },
+  {
+   "id": "rake_tube",
+   "label": "20 x 20 x 2 aluminium tube",
+   "kind": "bought"
+  },
+  {
+   "id": "camera",
+   "label": "ESP32-CAM camera board",
+   "kind": "bought"
+  },
+  {
+   "id": "ball_0",
+   "label": "10 mm steel ball",
+   "kind": "bought"
+  },
+  {
+   "id": "ball_1",
+   "label": "10 mm steel ball",
+   "kind": "bought"
+  },
+  {
+   "id": "ball_2",
+   "label": "10 mm steel ball",
+   "kind": "bought"
+  }
+ ],
+ "clash": []
+}

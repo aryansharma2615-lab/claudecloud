@@ -21,6 +21,8 @@ while designing and checking. Each says what, why (with the number), and where i
 | D255 | Forearm tail extended −65 → −75 mm | the ray-cast screw fit check found 2 of the 4 wrist-motor M3 screws inside the forearm's solid 8 mm end wall (heads buried, no tool access) | av/build_farmhand_av.py fit_check(): 30/30 screws clean |
 | D252 | Viewer renders at 1:2 scale (generic viewer only; the SP engine v5.3 renders 1:1) | the viewer template's far clip is 2 m and the robot spans ~1.5 m | cad/viewer_config.py |
 
+**2026-12-25: v3 replaces this robot.** D241, D246 to D249 and D251 are superseded by D256 to D262 in [ARM_V3.md](ARM_V3.md).
+
 ## Assumptions ledger (replace with measurements)
 Table 1500 × 750 × 750, printers against the back wall, 100 mm gap, H2S on the left with a left-hinged door
 opening 180°, door aperture 452 × 520 mm, plate front edge 60 mm behind the door, bed commanded to 250 mm,
