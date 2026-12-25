@@ -23,6 +23,8 @@ while designing and checking. Each says what, why (with the number), and where i
 
 **2026-12-25: v3 replaces this robot.** D241, D246 to D249 and D251 are superseded by D256 to D262 in [ARM_V3.md](ARM_V3.md).
 
+**Later the same day: SP Arm 1 replaces v3.** D263 to D271 in [ARM_1.md](ARM_1.md) supersede D256 to D262.
+
 ## Assumptions ledger (replace with measurements)
 Table 1500 × 750 × 750, printers against the back wall, 100 mm gap, H2S on the left with a left-hinged door
 opening 180°, door aperture 452 × 520 mm, plate front edge 60 mm behind the door, bed commanded to 250 mm,

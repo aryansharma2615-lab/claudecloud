@@ -1,5 +1,7 @@
 # Farmhand v3: one arm, one rake, plates stay in the printers
 
+> **Replaced 2026-12-25 by [ARM_1.md](ARM_1.md)** (normal six-joint arm with a gripper).
+
 Replaces the rail robot (v1) and the pusher + tray + flex station idea. Numbers: `sim/RAKE_REPORT.md`. Viewer: `av/farmhand_v3.html`.
 
 **One cycle:** print done -> bed cools -> camera check -> hook the door handle edge, crack it to 40 deg, go round the edge, push it open from

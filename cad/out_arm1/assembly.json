@@ -1,0 +1,415 @@
+{
+ "parts": [
+  {
+   "id": "base_housing",
+   "label": "Base housing",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Two 100 mm bearings take the tipping force, so the turning motor only has to turn.",
+   "size": [
+    170.0,
+    170.0,
+    92.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 733,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "turret",
+   "label": "Shoulder turret",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Holds the shoulder motor on one side and a bearing on the other, so the arm is held from both sides.",
+   "size": [
+    150.0,
+    175.0,
+    166.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 453,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "shoulder_hub",
+   "label": "Shoulder hub",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Bolts to the shoulder motor and clamps the upper-arm tube.",
+   "size": [
+    185.0,
+    91.0,
+    100.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 596,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "elbow_fork",
+   "label": "Elbow fork",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Holds the elbow motor and its support bearing.",
+   "size": [
+    204.0,
+    120.0,
+    104.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 397,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "elbow_hub",
+   "label": "Elbow hub",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Bolts to the elbow motor and clamps the forearm tube.",
+   "size": [
+    171.0,
+    84.0,
+    92.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 350,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "forearm_end",
+   "label": "Forearm end",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Holds the forearm-roll motor.",
+   "size": [
+    112.0,
+    68.0,
+    68.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 127,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "wrist_yoke",
+   "label": "Wrist yoke",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Joins forearm roll to wrist bend.",
+   "size": [
+    85.0,
+    83.0,
+    66.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 47,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "wrist_carrier",
+   "label": "Wrist carrier",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Holds the hand-roll motor.",
+   "size": [
+    72.0,
+    64.0,
+    64.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 38,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "gripper_body",
+   "label": "Gripper body",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Bambu H2S",
+   "note": "Carries the slide rail and the grip servo.",
+   "size": [
+    44.0,
+    216.0,
+    56.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 92,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "finger_r",
+   "label": "Finger and rack, right",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Ender 3 S1 Pro",
+   "note": "The two racks share one gear, so the fingers always close evenly.",
+   "size": [
+    122.0,
+    109.0,
+    36.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 31,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "pad_r",
+   "label": "Soft finger pad",
+   "kind": "printed",
+   "material": "TPU 95A",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Rubbery grip. The tip is soft too, in case it touches a plate.",
+   "size": [
+    64.0,
+    12.0,
+    18.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 3,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "finger_l",
+   "label": "Finger and rack, left",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Ender 3 S1 Pro",
+   "note": "The two racks share one gear, so the fingers always close evenly.",
+   "size": [
+    122.0,
+    109.0,
+    36.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 31,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "pad_l",
+   "label": "Soft finger pad",
+   "kind": "printed",
+   "material": "TPU 95A",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Rubbery grip. The tip is soft too, in case it touches a plate.",
+   "size": [
+    64.0,
+    12.0,
+    18.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 3,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "grip_gear",
+   "label": "Grip gear",
+   "kind": "printed",
+   "material": "PETG-CF",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Drawn as a plain disc. Teeth: module 1, 24 teeth.",
+   "size": [
+    23.4,
+    23.4,
+    16.8
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 4,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "camera_box",
+   "label": "Camera box",
+   "kind": "printed",
+   "material": "PETG",
+   "printer": "Ender 3 S1 Pro",
+   "note": "Looks along the fingers.",
+   "size": [
+    22.0,
+    36.0,
+    33.0
+   ],
+   "valid": true,
+   "solids": 1,
+   "grams": 8,
+   "fits": {
+    "Ender 3 S1 Pro": "yes",
+    "Bambu H2S": "yes"
+   }
+  },
+  {
+   "id": "slide_r",
+   "label": "MGN9 slide block",
+   "kind": "bought"
+  },
+  {
+   "id": "slide_l",
+   "label": "MGN9 slide block",
+   "kind": "bought"
+  },
+  {
+   "id": "stand",
+   "label": "Steel stand, 100 x 100 x 3 mm tube",
+   "kind": "bought"
+  },
+  {
+   "id": "stand_top",
+   "label": "Steel top plate, 12 mm",
+   "kind": "bought"
+  },
+  {
+   "id": "stand_foot",
+   "label": "Steel foot plate, bolted to the floor",
+   "kind": "bought"
+  },
+  {
+   "id": "stand_tie",
+   "label": "Tie bar to the table",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_motor",
+   "label": "RobStride 03 joint motor (base turn)",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_brg_low",
+   "label": "6816 bearing",
+   "kind": "bought"
+  },
+  {
+   "id": "j1_brg_top",
+   "label": "6816 bearing",
+   "kind": "bought"
+  },
+  {
+   "id": "j2_motor",
+   "label": "RobStride 04 joint motor (shoulder)",
+   "kind": "bought"
+  },
+  {
+   "id": "j2_brg",
+   "label": "6810 bearing",
+   "kind": "bought"
+  },
+  {
+   "id": "j2_brake",
+   "label": "Power-off brake (holds the arm when power is cut)",
+   "kind": "bought"
+  },
+  {
+   "id": "ua_tube",
+   "label": "50 x 50 x 3 aluminium tube",
+   "kind": "bought"
+  },
+  {
+   "id": "j3_motor",
+   "label": "RobStride 03 joint motor (elbow)",
+   "kind": "bought"
+  },
+  {
+   "id": "j3_brg",
+   "label": "6808 bearing",
+   "kind": "bought"
+  },
+  {
+   "id": "fa_tube",
+   "label": "40 x 40 x 2 aluminium tube",
+   "kind": "bought"
+  },
+  {
+   "id": "j4_motor",
+   "label": "RobStride 00 joint motor (forearm roll)",
+   "kind": "bought"
+  },
+  {
+   "id": "j5_motor",
+   "label": "RobStride 00 joint motor (wrist bend)",
+   "kind": "bought"
+  },
+  {
+   "id": "j6_motor",
+   "label": "RobStride 00 joint motor (hand roll)",
+   "kind": "bought"
+  },
+  {
+   "id": "grip_rail",
+   "label": "MGN9 slide rail, 216 mm",
+   "kind": "bought"
+  },
+  {
+   "id": "grip_servo",
+   "label": "STS3215 bus servo (grip)",
+   "kind": "bought"
+  },
+  {
+   "id": "camera",
+   "label": "ESP32-CAM camera board",
+   "kind": "bought"
+  }
+ ],
+ "clash": []
+}

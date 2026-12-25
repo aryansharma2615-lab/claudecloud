@@ -29,3 +29,6 @@ Read after the main v8 prompt and its PART E change / PART F. Nothing here repla
 - Skills linked during a session start may only show up in the next session.
 - Releasing is a CLAUDE.md rule, not a hook: a hook would also release half-finished edits. The start-up check reports anything
   changed but unreleased, so a skipped release is visible.
+
+## Farmhand demo changed (2026-12-25)
+Skip Part B's plate swapper / pusher / flex station. The robot is now SP Arm 1: see `docs/ARM_1.md` and `av/sp_arm1.html`.
